@@ -2,8 +2,6 @@
 
 Aplikasi web PHP native + MySQL/MariaDB (XAMPP) untuk menyimpan foto kegiatan kelas dalam album, dengan **pengolahan dan kompresi JPEG otomatis memakai PHP GD**.
 
-> Catatan: kode ini belum diuji di lingkungan pembuatnya (tanpa PHP). Jalankan skenario di bagian 7 dan laporkan bila ada error.
-
 ## 1. Alur Sistem
 
 ```
@@ -212,5 +210,6 @@ Rumus: `persen = ((ukuran awal − ukuran akhir) / ukuran awal) × 100%`. Angka 
 4. **(60 dtk)** *Bandingkan* sebelum/sesudah, watermark, lalu *Statistik*.
 5. **(30 dtk)** Lightbox, unduh ZIP.
 6. **(30 dtk)** Akun lain: hanya bisa melihat; admin: bisa moderasi. Tunjukkan `proses_upload_foto()` dan rumus kompresi.
-#   C l a s s G a l l e r y  
+#   C l a s s G a l l e r y 
+ 
  
