@@ -1,5 +1,6 @@
 # ClassGallery v2 — Galeri Multimedia Dokumentasi Kegiatan Kelas
 
+
 Aplikasi web PHP native + MySQL/MariaDB (XAMPP) untuk menyimpan foto kegiatan kelas dalam album, dengan **pengolahan dan kompresi JPEG otomatis memakai PHP GD**.
 
 ## 1. Alur Sistem
